@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GIF Search & Reaction Finder</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="top-bar">
+    <div class="container">
+      <h1>GIF Search & Reaction Finder</h1>
+   
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section class="search-box">
+      <form id="searchForm">
+        <input
+          type="text"
+          id="searchInput"
+          placeholder="Search GIFs"
+          autocomplete="off"
+        />
+        <button type="submit">Search</button>
+      </form>
+    </section>
+
+    <section class="reactions">
+      <h2>Quick Reactions</h2>
+      <div class="reaction-list" id="reactionList">
+        <button data-query="happy">Happy</button>
+        <button data-query="sad">Sad</button>
+        <button data-query="angry">Angry</button>
+        <button data-query="love">Love</button>
+        <button data-query="wow">Wow</button>
+        <button data-query="awkward">Awkward</button>
+        <button data-query="thank you">Thank You</button>
+        <button data-query="congratulations">Congrats</button>
+      </div>
+    </section>
+
+    <p class="status" id="status">Loading trending GIFs...</p>
+
+    <section class="gif-grid" id="gifGrid"></section>
+
+    <div class="pagination">
+      <button id="prevBtn" disabled>Previous</button>
+      <span id="pageInfo">Page 1</span>
+      <button id="nextBtn" disabled>Next</button>
+    </div>
+
+  </main>
+
+  
+
+  <script src="script.js"></script>
+</body>
+</html>
